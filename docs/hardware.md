@@ -105,7 +105,7 @@ The RX lines of the CAN and LIN buses, as well as io04 and io05, are on pins 0â€
 | P4 | CAN 1 EN |
 | P5 | CAN 1 nSTB |
 | P6 | INA237 alert, 0 = active (input) |
-| P7 | EXT_EN, J7 pin 3 (TP4), 1 = on |
+| P7 | EXT_EN, J7 pin 3, 1 = on |
 
 The nSTB and EN lines have pull-down resistors, so CAN stays off until the firmware enables it.
 

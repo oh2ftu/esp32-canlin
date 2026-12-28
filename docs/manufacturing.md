@@ -24,4 +24,4 @@ Based on BOM and JLCPCB assembly, price is in the range of 70-80 euro each inclu
 
 ## 3D model
 
-[board.step](board.step) was created with KiCad (`kicad-cli pcb export step`). It does not include J1, J5, J6, BOOT1, RESET1, U6, U8 and U10, so measure the connectors separately before designing an enclosure.
+[board.step](board.step) was created with KiCad (`kicad-cli pcb export step`). It does not include J1, J5, J6, J7, BOOT1, RESET1, U6, U8 and U10, so measure the connectors separately before designing an enclosure.
