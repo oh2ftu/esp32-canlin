@@ -13,7 +13,7 @@
 		(rev "rev 1.3")
 		(company "Koskimatic")
 		(comment 1 "Copyright (C) 2026 oh2ftu")
-		(comment 2 "Lisenssi: GPL-3.0-only, katso LICENSE")
+		(comment 2 "License: GPL-3.0-only, see LICENSE")
 	)
 	(layers
 		(0 "F.Cu" signal)

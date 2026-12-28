@@ -1,46 +1,46 @@
 # Esp32-2can2lin
 
-ESP32-C6-levy, jossa on kaksi CAN- ja kaksi LIN-väylää 12 V:n ajoneuvokäyttöön. Levy on 100 × 60 mm ja nelikerroksinen, ja se on suunniteltu KiCad 9:llä.
+An ESP32-C6 board with two CAN and two LIN buses for 12 V automotive use. The board is 100 × 60 mm with four layers, designed in KiCad 9.
 
-![Levyn 3D-kuva](docs/board-3d.png)
+![3D render of the board](docs/board-3d.png)
 
-> **Versio 1.3 (12/2026). Tätä versiota ei ole vielä valmistettu eikä testattu.**
+> **Version 1.3 (12/2026). This version has not been manufactured or tested yet.**
 
-## Ominaisuudet
+## Features
 
-- ESP32-C6-WROOM-1-N8: Wi-Fi, Bluetooth LE ja 802.15.4
-- 2 × CAN (TCAN1043A-Q1), päätevastus valittavissa kytkimellä
+- ESP32-C6-WROOM-1-N8: Wi-Fi, Bluetooth LE and 802.15.4
+- 2 × CAN (TCAN1043A-Q1) with switch-selectable termination
 - 2 × LIN (TJA1021BT)
-- 2 × 12 V:n tulo, jotka voivat herättää ESP32:n
-- Virran ja jännitteen mittaus (INA237), lämpötila ja kosteus (SHT40)
-- Syötön suojaus: sulake, ylijännitesuoja ja väärän napaisuuden suojaus
-- USB-C ohjelmointiin
-- Lepovirta laskennallisesti noin 0,17 mA ilman merkkivaloa D8 ja lisälaitteita
+- 2 × 12 V inputs that can wake the ESP32
+- Current and voltage monitoring (INA237), temperature and humidity (SHT40)
+- Supply protection: fuse, surge suppressor and reverse-polarity protection
+- USB-C for programming
+- Calculated sleep current about 0.17 mA, excluding LED D8 and external devices
 
-## Dokumentaatio
+## Documentation
 
-| Tiedosto | Sisältö |
+| File | Contents |
 |---|---|
-| [docs/laitteisto.md](docs/laitteisto.md) | liittimet, GPIO:t, I/O-laajentimet, syöttö ja lepotila |
-| [docs/valmistus.md](docs/valmistus.md) | valmistus, ladonta ja tarkistukset ennen tilausta |
-| [docs/schematic.pdf](docs/schematic.pdf) | kytkentäkaavio |
-| [docs/bom.csv](docs/bom.csv) | osaluettelo LCSC-numeroilla |
-| [kotelo/](kotelo/) | 3D-tulostettava kotelo |
-| [docs/board.step](docs/board.step) | 3D-malli esimerkiksi kotelon suunnitteluun |
-| [Levy päältä](docs/board-top.png), [levy alta](docs/board-bottom.png) | kuvat |
+| [docs/hardware.md](docs/hardware.md) | connectors, GPIOs, I/O expanders, power supply and sleep mode |
+| [docs/manufacturing.md](docs/manufacturing.md) | manufacturing, assembly and checks before ordering |
+| [docs/schematic.pdf](docs/schematic.pdf) | schematic |
+| [docs/bom.csv](docs/bom.csv) | bill of materials with LCSC part numbers |
+| [enclosure/](enclosure/) | 3D-printable enclosure |
+| [docs/board.step](docs/board.step) | 3D model of the board, for example for enclosure design |
+| [Top view](docs/board-top.png), [bottom view](docs/board-bottom.png) | images |
 
-## Avaaminen
+## Opening the project
 
-Avaa `esp32-canlincanlin.kicad_pro` KiCad 9:llä. ESP32-moduulin symboli ja 3D-malli tulevat Espressifin kirjastosta, jonka voi asentaa KiCadin lisäosien hallinnasta (Plugin and Content Manager). Levy avautuu ilman sitäkin.
+Open `esp32-canlincanlin.kicad_pro` in KiCad 9. The symbol and 3D model of the ESP32 module come from the Espressif library, which can be installed from KiCad's Plugin and Content Manager. The board also opens without it.
 
-## Lisenssi
+## License
 
 Copyright (C) 2026 oh2ftu
 
-Tämä suunnitelma on vapaa: sitä saa levittää ja muokata GNU General Public License -lisenssin version 3 ehdoilla. Koko teksti on tiedostossa [LICENSE](LICENSE). SPDX-tunnus: `GPL-3.0-only`.
+This design is free: you can redistribute and modify it under the terms of version 3 of the GNU General Public License. The full text is in [LICENSE](LICENSE). SPDX identifier: `GPL-3.0-only`.
 
-KiCadin, Espressifin ja osavalmistajien symboleita, footprinttejä ja 3D-malleja koskevat niiden omat lisenssit.
+Symbols, footprints and 3D models from KiCad, Espressif and component manufacturers are covered by their own licenses.
 
-## Vastuuvapaus
+## Disclaimer
 
-Suunnitelma julkaistaan sellaisenaan ilman mitään takuuta. Levyllä ei ole ajoneuvohyväksyntää, ja sen käyttö ajoneuvossa on omalla vastuullasi. Älä käytä sitä turvallisuuden kannalta tärkeisiin toimintoihin.
+This design is provided as is, without any warranty. The board has no automotive approval, and you use it in a vehicle at your own risk. Do not use it for safety-critical functions.

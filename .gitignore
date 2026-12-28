@@ -1,5 +1,5 @@
-# Vain luetellut tiedostot viedään gitiin; kaikki muu (varmuuskopiot,
-# tuotantotiedostot, välimuistit, kommentit) jää paikalliseksi.
+# Only the listed files are tracked; everything else (backups,
+# production files, caches, comments) stays local.
 /*
 !/.gitignore
 !/.gitattributes
@@ -17,4 +17,4 @@
 !/Library.pretty/TestPoint_Pad_Oval_1.4x0.5mm.kicad_mod
 !/Library.pretty/Texas_RDN0011B_QFN-FCMOD-11_3.5x4.5mm.kicad_mod
 !/docs/
-!/kotelo/
+!/enclosure/

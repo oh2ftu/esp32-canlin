@@ -1,0 +1,137 @@
+# Hardware
+
+Currents and sleep consumption are calculated, not measured.
+
+## Connectors
+
+### J6: vehicle connector (MQS 2×6)
+
+| Pin | Signal | Pin | Signal |
+|---|---|---|---|
+| 1 | GND | 7 | +12 V |
+| 2 | LIN1_INH | 8 | LIN1 |
+| 3 | LIN2_INH | 9 | LIN2 |
+| 4 | CAN1_L | 10 | CAN1_H |
+| 5 | CAN2_L | 11 | CAN2_H |
+| 6 | io04 (12 V input) | 12 | io05 (12 V input) |
+
+Connector parts (TE Connectivity, MQS, 12 positions):
+
+| Part | Manufacturer part number | Mouser |
+|---|---|---|
+| Board header, right angle, soldered by hand | 1355505-1 | 571-1355505-1 |
+| Wire harness receptacle housing | 968473-1 | 571-968473-1 |
+| Cover for the receptacle housing | 929051-1 | 571-929051-1 |
+
+The receptacle housing also needs MQS female contacts, which are crimped onto the wires. They are not included in this list.
+
+### J5: expansion (2×4, 2.54 mm)
+
+| Pin | Signal | Pin | Signal |
+|---|---|---|---|
+| 1 | 3.3 V | 2 | 5 V (output only) |
+| 3 | GND | 4 | GND |
+| 5 | io23 | 6 | TXD0 |
+| 7 | io22 | 8 | RXD0 |
+
+The J5 signals use 3.3 V logic levels.
+
+### J1: USB-C
+
+Programming and 3.3 V supply. The 5 V rail is generated only from the 12 V supply, so **CAN does not work on USB power alone**.
+
+## CAN termination (SW1)
+
+| Switches | Bus |
+|---|---|
+| 1 and 2 | CAN 1 |
+| 3 and 4 | CAN 2 |
+
+Both open = no termination, one closed = 120 Ω, both closed = 60 Ω.
+
+## GPIO
+
+| GPIO | Use | Direction |
+|---|---|---|
+| 0 | LIN 2 RX | input |
+| 1 | LIN 2 TX | output |
+| 2 | CAN 2 TX | output |
+| 3 | CAN 2 RX | input |
+| 4 | io04, 12 V = 0 | input |
+| 5 | io05, 12 V = 0 | input |
+| 6 | CAN 1 RX | input |
+| 7 | LIN 1 RX | input |
+| 8, 9 | boot mode, GPIO9 = BOOT1 | |
+| 10 | LED D7, 0 = on | output |
+| 11 | I/O expander interrupt, 0 = active | input |
+| 12, 13 | USB D−, D+ | |
+| 16, 17 | TXD0, RXD0 (J5) | |
+| 18, 19 | I²C SDA, SCL | |
+| 20 | LIN 1 TX | output |
+| 21 | CAN 1 TX | output |
+| 22, 23 | J5 | free |
+
+The RX lines of the CAN and LIN buses, as well as io04 and io05, are on pins 0–7, so all of them can wake the ESP32 from deep sleep.
+
+## I²C
+
+| Address | Device |
+|---|---|
+| 0x20 | U7, TCA6408A |
+| 0x21 | U9, TCA6408A |
+| 0x40 | U11, INA237 (shunt R3 = 50 mΩ) |
+| 0x44 | U10, SHT40 |
+
+### U7 (0x20)
+
+| Pin | Signal |
+|---|---|
+| P0 | CAN 2 nSTB |
+| P1 | CAN 2 EN |
+| P2 | LIN 1 SLP |
+| P3 | LIN 2 SLP |
+| P4 | CAN 1 EN |
+| P5 | CAN 1 nSTB |
+| P6 | INA237 alert, 0 = active (input) |
+| P7 | free (TP4) |
+
+The nSTB and EN lines have pull-down resistors, so CAN stays off until the firmware enables it.
+
+### U9 (0x21)
+
+| Pin | Signal |
+|---|---|
+| P0–P3 | LEDs D1–D4, 0 = on |
+| P4 | LED D6, 0 = on |
+| P5 | LED D5, 0 = on |
+| P6, P7 | free |
+
+## Power supply
+
+| Part | Function |
+|---|---|
+| F1, D11 | 2 A fuse and surge suppressor |
+| U12, Q3 | reverse-polarity protection |
+| U6 | 5 V, 0.6 A |
+| U8 | 3.3 V, 1 A |
+
+U8 is supplied from either 12 V or USB. The 5 V and 3.3 V rails are always on so that the buses can wake the board.
+
+## Sleep mode
+
+Calculated consumption from a 12.6 V supply at room temperature:
+
+| Condition | Current |
+|---|---|
+| All devices in sleep mode, D8 removed | about 0.17 mA |
+| Same, D8 lit | about 1.5 mA |
+
+D8 is lit whenever the 3.3 V rail is on. Remove R49 to disable it. The supply of a device connected to J5 cannot be switched off by firmware.
+
+Before entering deep sleep, the firmware must:
+
+1. put U4 and U5 into sleep mode with the go-to-sleep command
+2. set the SLP lines of the LIN transceivers low
+3. put the INA237 into shutdown mode
+4. set the LED outputs high
+5. configure P7 of U7 and P6 and P7 of U9 as outputs driven low, because they float when used as inputs.

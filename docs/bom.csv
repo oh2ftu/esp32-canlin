@@ -1,4 +1,4 @@
-"Osat","Määrä","Arvo","Kotelo","LCSC"
+"References","Quantity","Value","Footprint","LCSC"
 "BOOT1,RESET1","2","KMS221GLFS","Button_Switch_SMD:SW_SPST_CK_KMS2xxGP","C221698"
 "C1","1","100uF 50V","Capacitor_SMD:CP_Elec_8x10.5","C401720"
 "C2,C3,C5,C6,C8,C9,C11,C12,C14,C15,C20,C21,C45,C47","14","100nF","Capacitor_SMD:C_0603_1608Metric","C14663"

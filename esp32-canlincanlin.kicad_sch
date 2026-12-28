@@ -10,7 +10,7 @@
 		(rev "rev 1.3")
 		(company "Koskimatic")
 		(comment 1 "Copyright (C) 2026 oh2ftu")
-		(comment 2 "Lisenssi: GPL-3.0-only, katso LICENSE")
+		(comment 2 "License: GPL-3.0-only, see LICENSE")
 	)
 	(lib_symbols
 		(symbol "Connector:TestPoint"
@@ -8881,7 +8881,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "5 V: vain akkulinjasta, FB suoraan lähtöön = kiinteä 5 V"
+	(text "5 V: from battery line only, FB direct to output = fixed 5 V"
 		(exclude_from_sim no)
 		(at 165.1 236.22 0)
 		(effects
@@ -8892,7 +8892,7 @@
 		)
 		(uuid "50ca803b-3c28-41a0-8820-281a35ebec76")
 	)
-	(text "3,3 V: akku (D20) tai USB (D19). VOUT = 1 V x (1 + 23k/10k)"
+	(text "3.3 V: battery (D20) or USB (D19), FB direct to output = fixed 3.3 V"
 		(exclude_from_sim no)
 		(at 22.86 236.22 0)
 		(effects
@@ -17444,7 +17444,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "3-36 V, 0,6 A buck-moduuli, kiinteä 5 V, integroitu kela"
+		(property "Description" "3-36 V, 0.6 A buck module, fixed 5 V, integrated inductor"
 			(at 215.9 254 0)
 			(effects
 				(font
@@ -19805,7 +19805,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Hidas sulake 2 A / 63 V (Littelfuse 0468002.NRHF)"
+		(property "Description" "Slow-blow fuse 2 A / 63 V (Littelfuse 0468002.NRHF)"
 			(at 20.32 17.78 0)
 			(effects
 				(font
@@ -23124,7 +23124,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "3-36 V, 1 A buck-moduuli, kiinteä 3,3 V, integroitu kela"
+		(property "Description" "3-36 V, 1 A buck module, fixed 3.3 V, integrated inductor"
 			(at 88.9 254 0)
 			(effects
 				(font
@@ -23295,7 +23295,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "60 V N-MOSFET, takavirran esto"
+		(property "Description" "60 V N-MOSFET, reverse current blocking"
 			(at 71.12 20.32 0)
 			(effects
 				(font
@@ -27579,7 +27579,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Kaksisuuntainen ylijännitesuoja (TVS) 600 W, 33 V, SMB"
+		(property "Description" "Bidirectional surge suppressor (TVS) 600 W, 33 V, SMB"
 			(at 30.48 21.59 0)
 			(effects
 				(font
@@ -28721,7 +28721,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Ideaalidiodin ohjain, väärän napaisuuden suojaus"
+		(property "Description" "Ideal diode controller, reverse polarity protection"
 			(at 71.12 35.56 0)
 			(effects
 				(font
@@ -32072,7 +32072,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "40V 3A Schottky, estää USB-syötön akkulinjaan"
+		(property "Description" "40V 3A Schottky, blocks USB supply from battery line"
 			(at 31.75 246.38 0)
 			(effects
 				(font
