@@ -9,6 +9,8 @@
 		(date "2026-12-22")
 		(rev "rev 1.3")
 		(company "Koskimatic")
+		(comment 1 "Copyright (C) 2026 oh2ftu")
+		(comment 2 "Lisenssi: GPL-3.0-only, katso LICENSE")
 	)
 	(lib_symbols
 		(symbol "Connector:TestPoint"
@@ -26326,7 +26328,7 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C11702"
+		(property "LCSC" "C17168"
 			(at 111.76 248.92 0)
 			(effects
 				(font

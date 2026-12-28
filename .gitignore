@@ -4,6 +4,7 @@
 !/.gitignore
 !/.gitattributes
 !/README.md
+!/LICENSE
 !/esp32-canlincanlin.kicad_pro
 !/esp32-canlincanlin.kicad_sch
 !/esp32-canlincanlin.kicad_pcb

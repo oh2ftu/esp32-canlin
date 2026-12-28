@@ -7,6 +7,14 @@
 		(legacy_teardrops no)
 	)
 	(paper "A4")
+	(title_block
+		(title "Esp32-2can2lin")
+		(date "2026-12-28")
+		(rev "rev 1.3")
+		(company "Koskimatic")
+		(comment 1 "Copyright (C) 2026 oh2ftu")
+		(comment 2 "Lisenssi: GPL-3.0-only, katso LICENSE")
+	)
 	(layers
 		(0 "F.Cu" signal)
 		(4 "In1.Cu" signal)
@@ -35377,6 +35385,18 @@
 		(effects
 			(font
 				(size 0.7 0.7)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "(C) oh2ftu, GPL-3.0"
+		(at 38.989 51.2 0)
+		(layer "F.SilkS")
+		(uuid "04fe9686-1591-4a3f-aaa4-855c9c9e3b37")
+		(effects
+			(font
+				(size 0.8 0.8)
 				(thickness 0.15)
 			)
 			(justify left bottom)

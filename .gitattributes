@@ -3,3 +3,4 @@
 *.md          text
 *.pdf         binary
 *.png         binary
+*.step        text eol=lf
