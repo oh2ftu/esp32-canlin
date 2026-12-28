@@ -1,0 +1,18 @@
+# Vain luetellut tiedostot viedään gitiin; kaikki muu (varmuuskopiot,
+# tuotantotiedostot, välimuistit, kommentit) jää paikalliseksi.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/esp32-canlincanlin.kicad_pro
+!/esp32-canlincanlin.kicad_sch
+!/esp32-canlincanlin.kicad_pcb
+!/Library.kicad_sym
+!/fp-lib-table
+!/sym-lib-table
+!/Library.pretty/
+/Library.pretty/*
+!/Library.pretty/MQS_02x06_P2.54_1355505.kicad_mod
+!/Library.pretty/TestPoint_Pad_Oval_1.4x0.5mm.kicad_mod
+!/Library.pretty/Texas_RDN0011B_QFN-FCMOD-11_3.5x4.5mm.kicad_mod
+!/docs/

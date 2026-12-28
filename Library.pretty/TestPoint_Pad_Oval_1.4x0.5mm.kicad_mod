@@ -1,0 +1,62 @@
+(footprint "TestPoint_Pad_Oval_1.4x0.5mm"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Bare copper test pad, oval 1.4 x 0.5 mm, no paste")
+	(tags "test point pad oval")
+	(property "Reference" "REF**"
+		(at 0 -0.9 0)
+		(layer "F.Fab")
+		(uuid "dd21695c-a02f-41dc-9ef6-3b4b2716265d")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "TestPoint_Pad_Oval_1.4x0.5mm"
+		(at 0 0.9 0)
+		(layer "F.Fab")
+		(uuid "eb573151-2073-447c-a293-6ed736058173")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d6cf7fbe-f923-439d-97e8-7e7c139fed3f")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8a30a737-94f3-40f8-a0f9-e90c351a597d")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+		)
+	)
+	(attr smd exclude_from_pos_files exclude_from_bom allow_missing_courtyard)
+	(pad "1" smd oval
+		(at 0 0)
+		(size 1.4 0.5)
+		(layers "F.Cu" "F.Mask")
+		(uuid "f3f48d62-d074-4b62-aad8-584ddddfb828")
+	)
+	(embedded_fonts no)
+)

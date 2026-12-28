@@ -1,0 +1,5 @@
+*.kicad_*     text eol=lf
+*-lib-table   text eol=lf
+*.md          text
+*.pdf         binary
+*.png         binary
