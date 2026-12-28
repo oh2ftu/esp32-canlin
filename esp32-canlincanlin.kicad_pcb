@@ -18588,7 +18588,7 @@
 		(descr "Resistor SMD 1206 (3216 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor")
 		(property "Reference" "R3"
-			(at -3.81 0 0)
+			(at -3.1242 0 0)
 			(layer "F.SilkS")
 			(uuid "ad560916-c9cf-459d-8a13-e244446535d8")
 			(effects
@@ -36352,6 +36352,18 @@
 			(justify left bottom)
 		)
 	)
+	(gr_text "50mOhm"
+		(at 94.996 88.646 0)
+		(layer "F.SilkS")
+		(uuid "2ac10122-fe9c-4935-a5be-9ca6d7b5c4f5")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.15)
+			)
+			(justify left bottom)
+		)
+	)
 	(gr_text "3V3"
 		(at 38.354 104.013 0)
 		(layer "F.SilkS")
@@ -36388,6 +36400,19 @@
 			(justify left bottom)
 		)
 	)
+	(gr_text "LED: 0=on"
+		(at 41.529 88.9 0)
+		(layer "F.SilkS")
+		(uuid "53118cb4-9e73-478b-8bb4-a96f077dc5bc")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.15)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
 	(gr_text "12V"
 		(at 124.079 104.14 0)
 		(layer "F.SilkS")
@@ -36412,7 +36437,7 @@
 			(justify left)
 		)
 	)
-	(gr_text "U9, 0x21\nSDA: io18\nSCL: io19\nINT: io11\nio0-3: D1-4\nio4: D6, io5: D5\nio6-7: nc"
+	(gr_text "U9, 0x21\nSDA: io18\nSCL: io19\nINT: io11\nP0-3: D1-4\nP4: D6, P5: D5\nio6-7: nc"
 		(at 52.451 87.503 0)
 		(layer "F.SilkS")
 		(uuid "687aef8c-90b1-44a5-a140-3ff88a63d337")
@@ -36451,7 +36476,7 @@
 		)
 	)
 	(gr_text "SW1\n1: CAN1 120R\n2: CAN1 120R\n3: CAN2 120R\n4: CAN2 120R"
-		(at 46.482 79.756 0)
+		(at 46.482 78.359 0)
 		(layer "F.SilkS")
 		(uuid "7bbafaf3-beb7-4937-8047-a1102545989d")
 		(effects
@@ -36595,7 +36620,7 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "I2C:\n0x20: U7\n0x21: U9\n0x40: U11 (INA)"
+	(gr_text "I2C:\n0x20: U7\n0x21: U9\n0x40: U11 (INA)\n0x44: U10 (SHT40)"
 		(at 44.577 63.246 0)
 		(layer "F.SilkS")
 		(uuid "c5fefe03-9eeb-4c13-b286-a51b839a1054")
@@ -36657,6 +36682,19 @@
 			(justify left bottom)
 		)
 	)
+	(gr_text "io10"
+		(at 43.307 66.929 0)
+		(layer "F.SilkS")
+		(uuid "f91e0ede-baf2-4a69-b59b-884ffa503898")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.15)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
 	(gr_text "U7, 0x20\nSDA: io18\nSCL: io19\nINT: io11\nP0: can2_s\nP1: can2_en\nP2: lin1_slp\nP3: lin2_slp\nP4: can1_en\nP5: can1_s\nP6: ina_alrt\nP7: J7:3 ext_en"
 		(at 80.899 62.738 0)
 		(layer "F.SilkS")
@@ -36694,7 +36732,7 @@
 			(justify left bottom mirror)
 		)
 	)
-	(gr_text "D1-D8: KT-0603R (LED)\nD9, D10: SS14\nD11: SMBJ33CA\nD12-D14: H5VND5B\nD15, D16: 1N4148W\nD17, D18: SZNUP2105L\nD19, D20: SS34\nD23, D24: BZX84-C12\nF1: 2A 63V T, 1206\nF2, F3: PTC 120mA 60V, 1206\nFL1, FL2: DLW43SH101XK2L\nJ1: TYPE-C-31-M-12\nJ5: 2x4 2.54mm\nJ6: MQS 2x6"
+	(gr_text "D1-D8: KT-0603R (LED)\nD9, D10: SS14\nD11: SMBJ33CA\nD12-D14: H5VND5B\nD15, D16: 1N4148W\nD17, D18: SZNUP2105L\nD19, D20: SS34\nD23, D24: BZX84-C12\nF1: 2A 63V T, 1206\nF2, F3: PTC 120mA 60V, 1206\nF4: 1A 63V T, 1206\nFL1, FL2: DLW43SH101XK2L\nJ1: TYPE-C-31-M-12\nJ5: 2x4 2.54mm\nJ6: MQS 2x6\nJ7: 1x3 2.54mm"
 		(at 49.149 66.802 180)
 		(layer "B.SilkS")
 		(uuid "7228f6bd-b7f9-48b2-9d3f-40e045207ed7")

@@ -118,6 +118,16 @@ The nSTB and EN lines have pull-down resistors, so CAN stays off until the firmw
 | P5 | LED D5, 0 = on |
 | P6, P7 | free |
 
+### INA237 (0x40)
+
+| Setting | Value |
+|---|---|
+| ADCRANGE | 0 (±163.84 mV, about ±3.28 A with R3) |
+| CURRENT_LSB | 100 µA |
+| SHUNT_CAL | 4096 (0x1000, the reset value) |
+
+A positive reading is current drawn by the board. Do not use ADCRANGE = 1: its range ends at about 0.82 A. The bus voltage is measured on the supply side of R3.
+
 ## Power supply
 
 | Part | Function |
