@@ -36,6 +36,18 @@ The receptacle housing also needs MQS female contacts, which are crimped onto th
 
 The J5 signals use 3.3 V logic levels.
 
+### J7: expansion power (1Ã—3, 2.54 mm)
+
+| Pin | Signal |
+|---|---|
+| 1 | 12 V, 1 A fuse (F4) |
+| 2 | GND |
+| 3 | EXT_EN, 3.3 V output from U7 P7 |
+
+J7 is meant for an add-on board with its own regulator, for example an LTE modem. The 12 V supply is taken after the reverse-polarity protection and the current shunt, so the INA237 measures its current too. EXT_EN has a pull-down resistor (R65), so the add-on board stays off until the firmware enables it. The regulator of the add-on board must tolerate the vehicle's voltage transients: D11 limits them to about 53 V.
+
+**The connector is not keyed. Check the orientation before connecting it.**
+
 ### J1: USB-C
 
 Programming and 3.3 V supply. The 5 V rail is generated only from the 12 V supply, so **CAN does not work on USB power alone**.
@@ -93,7 +105,7 @@ The RX lines of the CAN and LIN buses, as well as io04 and io05, are on pins 0â€
 | P4 | CAN 1 EN |
 | P5 | CAN 1 nSTB |
 | P6 | INA237 alert, 0 = active (input) |
-| P7 | free (TP4) |
+| P7 | EXT_EN, J7 pin 3 (TP4), 1 = on |
 
 The nSTB and EN lines have pull-down resistors, so CAN stays off until the firmware enables it.
 
@@ -112,6 +124,7 @@ The nSTB and EN lines have pull-down resistors, so CAN stays off until the firmw
 |---|---|
 | F1, D11 | 2 A fuse and surge suppressor |
 | U12, Q3 | reverse-polarity protection |
+| F4 | 1 A fuse for J7 |
 | U6 | 5 V, 0.6 A |
 | U8 | 3.3 V, 1 A |
 
@@ -134,4 +147,5 @@ Before entering deep sleep, the firmware must:
 2. set the SLP lines of the LIN transceivers low
 3. put the INA237 into shutdown mode
 4. set the LED outputs high
-5. configure P7 of U7 and P6 and P7 of U9 as outputs driven low, because they float when used as inputs.
+5. configure P6 and P7 of U9 as outputs driven low, because they float when used as inputs
+6. set EXT_EN (P7 of U7) low to switch off the add-on board.

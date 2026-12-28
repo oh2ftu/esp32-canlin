@@ -14,7 +14,7 @@
 ## Assembly
 
 - **Do not populate:** C46, R2, R11, R15 and R62. Without R62 and C46, U8 works as a fixed 3.3 V version.
-- **Solder by hand:** J5 (2×4 pin header, 2.54 mm) and J6 (TE 1355505-1). The mating parts for J6 are listed in [hardware.md](hardware.md).
+- **Solder by hand:** J5 (2×4 pin header, 2.54 mm), J7 (1×3 pin header, 2.54 mm) and J6 (TE 1355505-1). The mating parts for J6 are listed in [hardware.md](hardware.md).
 - **BOOT1 and RESET1** can be left out. The ESP32-C6 can usually be programmed over USB without them.
 - **D17 and D18** are the surge suppressors for the CAN lines. Install them before using the board in a vehicle. C233494 (SZNUP2105LT1G) and C719799 (SZNUP2105LT3G) are the same part on different reel sizes, so either can be used.
 
