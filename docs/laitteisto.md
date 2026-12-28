@@ -15,6 +15,16 @@ Virrat ja lepokulutus ovat laskettuja, eivät mitattuja.
 | 5 | CAN2_L | 11 | CAN2_H |
 | 6 | io04 (12 V:n tulo) | 12 | io05 (12 V:n tulo) |
 
+Liitinosat (TE Connectivity, MQS, 12-napainen):
+
+| Osa | Valmistajan osanumero | Mouser |
+|---|---|---|
+| Levyn rima, kulmamalli, juotetaan käsin | 1355505-1 | 571-1355505-1 |
+| Johtosarjan pistokerunko | 968473-1 | 571-968473-1 |
+| Pistokerungon suojakansi | 929051-1 | 571-929051-1 |
+
+Pistokerunkoon tarvitaan lisäksi MQS-naaraskontaktit, jotka puristetaan johtoihin. Ne eivät ole tässä luettelossa.
+
 ### J5: laajennus (2×4, 2,54 mm)
 
 | Nasta | Signaali | Nasta | Signaali |

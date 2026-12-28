@@ -14,7 +14,7 @@
 ## Ladonta
 
 - **Ei ladota:** C46, R2, R11, R15 ja R62. Ilman R62:ta ja C46:ta U8 toimii kiinteänä 3,3 V:n versiona.
-- **Juotetaan käsin:** J5 ja J6.
+- **Juotetaan käsin:** J5 (2×4-piikkirima, 2,54 mm) ja J6 (TE 1355505-1). J6:n vastakappaleen osat ovat tiedostossa [laitteisto.md](laitteisto.md).
 - **BOOT1 ja RESET1** voi jättää pois. ESP32-C6:n voi yleensä ohjelmoida USB:n kautta ilman niitä.
 - **D17 ja D18** ovat CAN-linjojen ylijännitesuojat. Asenna ne ennen ajoneuvokäyttöä.
 

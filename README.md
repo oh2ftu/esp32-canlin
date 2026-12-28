@@ -25,6 +25,7 @@ ESP32-C6-levy, jossa on kaksi CAN- ja kaksi LIN-v채yl채채 12 V:n ajoneuvok채ytt�
 | [docs/valmistus.md](docs/valmistus.md) | valmistus, ladonta ja tarkistukset ennen tilausta |
 | [docs/schematic.pdf](docs/schematic.pdf) | kytkent채kaavio |
 | [docs/bom.csv](docs/bom.csv) | osaluettelo LCSC-numeroilla |
+| [kotelo/](kotelo/) | 3D-tulostettava kotelo |
 | [docs/board.step](docs/board.step) | 3D-malli esimerkiksi kotelon suunnitteluun |
 | [Levy p채채lt채](docs/board-top.png), [levy alta](docs/board-bottom.png) | kuvat |
 
