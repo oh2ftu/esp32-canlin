@@ -9074,6 +9074,17 @@
 		)
 		(uuid "abbacc49-7559-48ef-9cfb-4991d92c808f")
 	)
+	(text "Expansion power (e.g. LTE modem):\n12 V 1 A, GND, enable 3.3 V"
+		(exclude_from_sim no)
+		(at 144.78 163.83 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c8f4c390-20ad-4d0c-a1c5-4cdf6b291d87")
+	)
 	(junction
 		(at 43.18 184.15)
 		(diameter 0)
@@ -9481,6 +9492,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9bf2f14c-99cd-4938-aa33-dc6b14dbc67b")
+	)
+	(junction
+		(at 157.48 180.34)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a1b821c0-4105-4b44-9161-3643db09eab3")
 	)
 	(junction
 		(at 19.05 54.61)
@@ -10156,6 +10173,16 @@
 	)
 	(wire
 		(pts
+			(xy 154.94 180.34) (xy 157.48 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f66a6c8-a956-4a6e-a0bc-affd41d158ad")
+	)
+	(wire
+		(pts
 			(xy 368.3 219.71) (xy 368.3 227.33)
 		)
 		(stroke
@@ -10303,6 +10330,16 @@
 			(type default)
 		)
 		(uuid "13d849de-914e-4bee-a5a7-083d56b203d0")
+	)
+	(wire
+		(pts
+			(xy 157.48 177.8) (xy 162.56 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "13df158a-b80b-4d82-a708-e3b10ed7c635")
 	)
 	(wire
 		(pts
@@ -10743,6 +10780,16 @@
 			(type default)
 		)
 		(uuid "2e06d2e3-45ff-4bff-a392-1ecff2ca80f0")
+	)
+	(wire
+		(pts
+			(xy 157.48 180.34) (xy 162.56 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e0e435a-4c2c-4bb6-9265-75868ee79bce")
 	)
 	(wire
 		(pts
@@ -12536,6 +12583,16 @@
 	)
 	(wire
 		(pts
+			(xy 73.66 208.28) (xy 73.66 213.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9fc74f54-6e6f-4999-a1f9-b38b09379b58")
+	)
+	(wire
+		(pts
 			(xy 25.4 246.38) (xy 27.94 246.38)
 		)
 		(stroke
@@ -12923,6 +12980,16 @@
 			(type default)
 		)
 		(uuid "b95beee0-e096-4e9f-b8d0-60e932c5d997")
+	)
+	(wire
+		(pts
+			(xy 147.32 175.26) (xy 149.86 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bab6ab40-4e5d-4c2e-b73f-e1b344735b38")
 	)
 	(wire
 		(pts
@@ -13443,6 +13510,16 @@
 			(type default)
 		)
 		(uuid "da5eec13-128d-42c1-ab0e-72e1b6d2b6e2")
+	)
+	(wire
+		(pts
+			(xy 154.94 175.26) (xy 162.56 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db6b4c69-92e9-4f26-8e74-8bc4792fa6b5")
 	)
 	(wire
 		(pts
@@ -14146,6 +14223,26 @@
 			)
 		)
 	)
+	(global_label "EXT_EN"
+		(shape input)
+		(at 154.94 180.34 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0199807d-729d-46e4-8261-a6c78336b4a6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 154.94 180.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+	)
 	(global_label "LIN2"
 		(shape bidirectional)
 		(at 331.47 204.47 0)
@@ -14823,6 +14920,26 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "EXT_EN"
+		(shape output)
+		(at 73.66 213.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4767da2a-19ac-4265-8ec5-eb364bde12a6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 73.66 213.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 				(hide yes)
 			)
 		)
@@ -16447,6 +16564,28 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "INA_ALRT"
+		(shape input)
+		(at 124.46 144.78 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "fbbaed89-edd8-427d-9283-71e5cec7083e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 135.791 144.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 				(hide yes)
 			)
 		)
@@ -19721,6 +19860,71 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 157.48 185.42 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2a2b58e8-3243-4943-ac33-d62fc9d568db")
+		(property "Reference" "#PWR0966"
+			(at 157.48 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 157.48 190.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 157.48 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 157.48 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 157.48 185.42 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "3a8393d4-0b16-4dca-9481-dc184ae6d861")
+		)
+		(instances
+			(project "esp32-canlincanlin"
+				(path "/83654c16-c4a9-4ecb-a820-5698f56bd80c"
+					(reference "#PWR0966")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3.3V")
 		(at 181.61 72.39 270)
 		(unit 1)
@@ -19926,6 +20130,71 @@
 			(project "esp32-canlincanlin"
 				(path "/83654c16-c4a9-4ecb-a820-5698f56bd80c"
 					(reference "#PWR072")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 124.46 139.7 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2b614b4c-d98f-4b1b-a5de-1820aa41506d")
+		(property "Reference" "#PWR0964"
+			(at 124.46 143.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 124.46 133.604 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 124.46 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 124.46 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 124.46 139.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "f2c396a5-3aef-4f85-b536-1d9fb0fe5e24")
+		)
+		(instances
+			(project "esp32-canlincanlin"
+				(path "/83654c16-c4a9-4ecb-a820-5698f56bd80c"
+					(reference "#PWR0964")
 					(unit 1)
 				)
 			)
@@ -21575,6 +21844,84 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:Fuse_Small")
+		(at 152.4 175.26 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "4a03fe7c-59ea-4c5d-a340-89329ea95f34")
+		(property "Reference" "F4"
+			(at 151.13 170.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1A 63V T"
+			(at 151.13 172.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Fuse:Fuse_1206_3216Metric"
+			(at 152.4 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 152.4 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Slow-blow fuse 1 A / 63 V (Littelfuse 0468001.NRHF)"
+			(at 152.4 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C45157"
+			(at 152.4 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "3dc9d86a-d4bf-4eba-a53e-69187869f4b9")
+		)
+		(pin "2"
+			(uuid "e81eef67-e17b-45dd-b876-6afcdb84c3af")
+		)
+		(instances
+			(project "esp32-canlincanlin"
+				(path "/83654c16-c4a9-4ecb-a820-5698f56bd80c"
+					(reference "F4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Connector:TestPoint")
 		(at 26.67 17.78 0)
 		(unit 1)
@@ -21713,6 +22060,71 @@
 			(project "esp32-canlincanlin"
 				(path "/83654c16-c4a9-4ecb-a820-5698f56bd80c"
 					(reference "C38")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 157.48 177.8 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "4c4afc39-920b-4812-89a1-278df2aa0b3e")
+		(property "Reference" "#PWR0967"
+			(at 157.48 177.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 152.4 177.8 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 157.48 177.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 157.48 177.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 157.48 177.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "60e0e32e-93cf-4580-8156-6366e5c715d6")
+		)
+		(instances
+			(project "esp32-canlincanlin"
+				(path "/83654c16-c4a9-4ecb-a820-5698f56bd80c"
+					(reference "#PWR0967")
 					(unit 1)
 				)
 			)
@@ -25155,6 +25567,82 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R_Small")
+		(at 157.48 182.88 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "760053dc-517f-48b6-aa1a-c22d09fb2873")
+		(property "Reference" "R65"
+			(at 161.29 182.245 0)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Value" "100k"
+			(at 161.29 184.785 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 157.48 182.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 157.48 182.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 157.48 182.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C25741"
+			(at 157.48 182.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "3bfe871c-5b61-462a-9e10-b6c9ea96a63c")
+		)
+		(pin "2"
+			(uuid "b69e3069-edc1-48c8-84fe-e83048cfd46f")
+		)
+		(instances
+			(project "esp32-canlincanlin"
+				(path "/83654c16-c4a9-4ecb-a820-5698f56bd80c"
+					(reference "R65")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3.3V")
 		(at 191.77 104.14 0)
 		(unit 1)
@@ -28579,6 +29067,71 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+12V")
+		(at 147.32 175.26 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a4ed1689-1984-4a85-b525-c1a23970a3f5")
+		(property "Reference" "#PWR0965"
+			(at 147.32 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+12V"
+			(at 147.32 170.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 147.32 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 147.32 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+12V\""
+			(at 147.32 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "4e7c9fa7-4dd2-47f8-b246-7fd63fe87637")
+		)
+		(instances
+			(project "esp32-canlincanlin"
+				(path "/83654c16-c4a9-4ecb-a820-5698f56bd80c"
+					(reference "#PWR0965")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Diode:1N4148W")
 		(at 232.41 198.12 180)
 		(unit 1)
@@ -28668,6 +29221,84 @@
 			(project "esp32-canlincanlin"
 				(path "/83654c16-c4a9-4ecb-a820-5698f56bd80c"
 					(reference "D15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 124.46 142.24 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a5f1b20c-c2a9-4af2-9618-258a144b1670")
+		(property "Reference" "R64"
+			(at 126.36 140.34 0)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 126.36 142.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 124.46 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 124.46 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 124.46 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C25744"
+			(at 124.46 142.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "fb33ee35-ede1-434e-a15d-4f3561707566")
+		)
+		(pin "2"
+			(uuid "b300a429-4f0a-44e5-bb21-99d25547f535")
+		)
+		(instances
+			(project "esp32-canlincanlin"
+				(path "/83654c16-c4a9-4ecb-a820-5698f56bd80c"
+					(reference "R64")
 					(unit 1)
 				)
 			)
@@ -31068,72 +31699,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 73.66 208.28 270)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(dnp no)
-		(uuid "c67f4e2b-dc2f-4c01-a48b-d73f03cb9361")
-		(property "Reference" "TP4"
-			(at 78.74 208.915 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "U7_P7"
-			(at 78.74 210.82 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Library:TestPoint_Pad_Oval_1.4x0.5mm"
-			(at 73.66 208.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 73.66 208.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "test point"
-			(at 73.66 208.28 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "c7235f6f-6484-4646-9c81-c904ff969719")
-		)
-		(instances
-			(project ""
-				(path "/83654c16-c4a9-4ecb-a820-5698f56bd80c"
-					(reference "TP4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 341.63 152.4 0)
 		(unit 1)
@@ -33496,6 +34061,76 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector_Generic:Conn_01x03")
+		(at 167.64 177.8 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(dnp yes)
+		(uuid "f1a17782-5976-4183-a578-4f8675e8c2ee")
+		(property "Reference" "J7"
+			(at 167.64 170.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x03"
+			(at 167.64 172.72 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
+			(at 167.64 177.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 167.64 177.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Expansion power: 1 = 12 V (1 A fuse), 2 = GND, 3 = EXT_EN (3.3 V)"
+			(at 167.64 177.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "0af6f12c-3c76-4e9a-8efd-6e3ea1ca7840")
+		)
+		(pin "1"
+			(uuid "bfba3ed2-08e0-4a03-ac02-75649561039b")
+		)
+		(pin "3"
+			(uuid "90c5d9c2-0c44-4ba5-8e1a-2c381aa8b9d7")
+		)
+		(instances
+			(project "esp32-canlincanlin"
+				(path "/83654c16-c4a9-4ecb-a820-5698f56bd80c"
+					(reference "J7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3.3V")
 		(at 193.04 190.5 0)
 		(unit 1)
@@ -35212,713 +35847,6 @@
 				)
 			)
 		)
-	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 124.46 142.24 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "a5f1b20c-c2a9-4af2-9618-258a144b1670")
-		(property "Reference" "R64"
-			(at 126.36 140.34 0)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10k"
-			(at 126.36 142.14 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 124.46 142.24 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 124.46 142.24 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor, small symbol"
-			(at 124.46 142.24 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C25744"
-			(at 124.46 142.24 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "fb33ee35-ede1-434e-a15d-4f3561707566")
-		)
-		(pin "2"
-			(uuid "b300a429-4f0a-44e5-bb21-99d25547f535")
-		)
-		(instances
-			(project "esp32-canlincanlin"
-				(path "/83654c16-c4a9-4ecb-a820-5698f56bd80c"
-					(reference "R64")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3.3V")
-		(at 124.46 139.7 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "2b614b4c-d98f-4b1b-a5de-1820aa41506d")
-		(property "Reference" "#PWR0964"
-			(at 124.46 143.51 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+3.3V"
-			(at 124.46 133.604 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 124.46 139.7 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 124.46 139.7 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 124.46 139.7 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "f2c396a5-3aef-4f85-b536-1d9fb0fe5e24")
-		)
-		(instances
-			(project "esp32-canlincanlin"
-				(path "/83654c16-c4a9-4ecb-a820-5698f56bd80c"
-					(reference "#PWR0964")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(global_label "INA_ALRT"
-		(shape input)
-		(at 124.46 144.78 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "fbbaed89-edd8-427d-9283-71e5cec7083e")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 135.791 144.78 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-				(hide yes)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:Fuse_Small")
-		(at 152.4 175.26 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "4a03fe7c-59ea-4c5d-a340-89329ea95f34")
-		(property "Reference" "F4"
-			(at 151.13 170.18 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1A 63V T"
-			(at 151.13 172.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Fuse:Fuse_1206_3216Metric"
-			(at 152.4 175.26 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 152.4 175.26 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Slow-blow fuse 1 A / 63 V (Littelfuse 0468001.NRHF)"
-			(at 152.4 175.26 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C45157"
-			(at 152.4 175.26 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "3dc9d86a-d4bf-4eba-a53e-69187869f4b9")
-		)
-		(pin "2"
-			(uuid "e81eef67-e17b-45dd-b876-6afcdb84c3af")
-		)
-		(instances
-			(project "esp32-canlincanlin"
-				(path "/83654c16-c4a9-4ecb-a820-5698f56bd80c"
-					(reference "F4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 157.48 182.88 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "760053dc-517f-48b6-aa1a-c22d09fb2873")
-		(property "Reference" "R65"
-			(at 161.29 182.245 0)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Value" "100k"
-			(at 161.29 184.785 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 157.48 182.88 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 157.48 182.88 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Resistor, small symbol"
-			(at 157.48 182.88 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C25741"
-			(at 157.48 182.88 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "3bfe871c-5b61-462a-9e10-b6c9ea96a63c")
-		)
-		(pin "2"
-			(uuid "b69e3069-edc1-48c8-84fe-e83048cfd46f")
-		)
-		(instances
-			(project "esp32-canlincanlin"
-				(path "/83654c16-c4a9-4ecb-a820-5698f56bd80c"
-					(reference "R65")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+12V")
-		(at 147.32 175.26 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "a4ed1689-1984-4a85-b525-c1a23970a3f5")
-		(property "Reference" "#PWR0965"
-			(at 147.32 175.26 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "+12V"
-			(at 147.32 170.18 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 147.32 175.26 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 147.32 175.26 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 147.32 175.26 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "4e7c9fa7-4dd2-47f8-b246-7fd63fe87637")
-		)
-		(instances
-			(project "esp32-canlincanlin"
-				(path "/83654c16-c4a9-4ecb-a820-5698f56bd80c"
-					(reference "#PWR0965")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 157.48 185.42 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "2a2b58e8-3243-4943-ac33-d62fc9d568db")
-		(property "Reference" "#PWR0966"
-			(at 157.48 185.42 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 157.48 190.5 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 157.48 185.42 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 157.48 185.42 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 157.48 185.42 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "3a8393d4-0b16-4dca-9481-dc184ae6d861")
-		)
-		(instances
-			(project "esp32-canlincanlin"
-				(path "/83654c16-c4a9-4ecb-a820-5698f56bd80c"
-					(reference "#PWR0966")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 157.48 177.8 270)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "4c4afc39-920b-4812-89a1-278df2aa0b3e")
-		(property "Reference" "#PWR0967"
-			(at 157.48 177.8 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Value" "GND"
-			(at 152.4 177.8 90)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 157.48 177.8 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" ""
-			(at 157.48 177.8 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 157.48 177.8 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "1"
-			(uuid "60e0e32e-93cf-4580-8156-6366e5c715d6")
-		)
-		(instances
-			(project "esp32-canlincanlin"
-				(path "/83654c16-c4a9-4ecb-a820-5698f56bd80c"
-					(reference "#PWR0967")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x03")
-		(at 167.64 177.8 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(dnp yes)
-		(uuid "f1a17782-5976-4183-a578-4f8675e8c2ee")
-		(property "Reference" "J7"
-			(at 167.64 170.18 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Conn_01x03"
-			(at 167.64 172.72 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
-			(at 167.64 177.8 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 167.64 177.8 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Expansion power: 1 = 12 V (1 A fuse), 2 = GND, 3 = EXT_EN (3.3 V)"
-			(at 167.64 177.8 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "0af6f12c-3c76-4e9a-8efd-6e3ea1ca7840")
-		)
-		(pin "1"
-			(uuid "bfba3ed2-08e0-4a03-ac02-75649561039b")
-		)
-		(pin "3"
-			(uuid "90c5d9c2-0c44-4ba5-8e1a-2c381aa8b9d7")
-		)
-		(instances
-			(project "esp32-canlincanlin"
-				(path "/83654c16-c4a9-4ecb-a820-5698f56bd80c"
-					(reference "J7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 147.32 175.26) (xy 149.86 175.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bab6ab40-4e5d-4c2e-b73f-e1b344735b38")
-	)
-	(wire
-		(pts
-			(xy 154.94 175.26) (xy 162.56 175.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "db6b4c69-92e9-4f26-8e74-8bc4792fa6b5")
-	)
-	(wire
-		(pts
-			(xy 157.48 177.8) (xy 162.56 177.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "13df158a-b80b-4d82-a708-e3b10ed7c635")
-	)
-	(wire
-		(pts
-			(xy 154.94 180.34) (xy 157.48 180.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0f66a6c8-a956-4a6e-a0bc-affd41d158ad")
-	)
-	(wire
-		(pts
-			(xy 157.48 180.34) (xy 162.56 180.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2e0e435a-4c2c-4bb6-9265-75868ee79bce")
-	)
-	(junction
-		(at 157.48 180.34)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a1b821c0-4105-4b44-9161-3643db09eab3")
-	)
-	(global_label "EXT_EN"
-		(shape input)
-		(at 154.94 180.34 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "0199807d-729d-46e4-8261-a6c78336b4a6")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 154.94 180.34 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(wire
-		(pts
-			(xy 73.66 208.28) (xy 73.66 213.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9fc74f54-6e6f-4999-a1f9-b38b09379b58")
-	)
-	(junction
-		(at 73.66 208.28)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7d7d4feb-34ff-4d7e-a9b7-efab142216c6")
-	)
-	(global_label "EXT_EN"
-		(shape output)
-		(at 73.66 213.36 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "4767da2a-19ac-4265-8ec5-eb364bde12a6")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 73.66 213.36 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-	)
-	(text "Expansion power (e.g. LTE modem):\n12 V 1 A, GND, enable 3.3 V"
-		(exclude_from_sim no)
-		(at 144.78 163.83 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "c8f4c390-20ad-4d0c-a1c5-4cdf6b291d87")
 	)
 	(sheet_instances
 		(path "/"
