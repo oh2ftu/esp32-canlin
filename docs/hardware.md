@@ -34,7 +34,7 @@ The receptacle housing also needs MQS female contacts, which are crimped onto th
 | 5 | io23 | 6 | TXD0 |
 | 7 | io22 | 8 | RXD0 |
 
-The J5 signals use 3.3 V logic levels.
+The J5 signals use 3.3 V logic levels and are not 5 V tolerant. Each signal has a 330 Ω series resistor (R66–R69) that limits fault current.
 
 ### J7: expansion power (1×3, 2.54 mm)
 

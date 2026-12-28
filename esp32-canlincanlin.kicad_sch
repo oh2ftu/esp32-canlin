@@ -14399,7 +14399,7 @@
 	)
 	(global_label "io23"
 		(shape bidirectional)
-		(at 382.27 48.26 180)
+		(at 361.95 48.26 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -14409,7 +14409,7 @@
 		)
 		(uuid "10c21215-de32-420e-9e59-ea5169f470db")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 374.0007 48.26 0)
+			(at 353.6807 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -14860,7 +14860,7 @@
 	)
 	(global_label "io22"
 		(shape bidirectional)
-		(at 382.27 50.8 180)
+		(at 361.95 50.8 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -14870,7 +14870,7 @@
 		)
 		(uuid "3ba4a61b-5c11-41c8-8ddb-6ab5c341fce4")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 374.0007 50.8 0)
+			(at 353.6807 50.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15034,7 +15034,7 @@
 	)
 	(global_label "RXD0"
 		(shape input)
-		(at 394.97 50.8 0)
+		(at 400.05 50.8 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -15044,7 +15044,7 @@
 		)
 		(uuid "4e15050c-82f4-42bd-8b12-e3bbb6e7aceb")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 402.9142 50.8 0)
+			(at 407.9942 50.8 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15100,7 +15100,7 @@
 	)
 	(global_label "TXD0"
 		(shape output)
-		(at 394.97 48.26 0)
+		(at 400.05 48.26 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -15110,7 +15110,7 @@
 		)
 		(uuid "4f9b486a-e312-4cbb-ad80-1299d833959c")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 402.6118 48.26 0)
+			(at 407.6918 48.26 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18096,7 +18096,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 394.97 43.18 270)
+		(at 387.35 43.18 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -18105,7 +18105,7 @@
 		(fields_autoplaced yes)
 		(uuid "12a69824-6ab7-4806-84b0-55b0e0d65049")
 		(property "Reference" "#PWR070"
-			(at 391.16 43.18 0)
+			(at 383.54 43.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18114,7 +18114,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 398.78 43.1799 90)
+			(at 391.16 43.1799 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18123,7 +18123,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 394.97 43.18 0)
+			(at 387.35 43.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18132,7 +18132,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 394.97 43.18 0)
+			(at 387.35 43.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -18141,7 +18141,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 394.97 43.18 0)
+			(at 387.35 43.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21623,7 +21623,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 382.27 43.18 90)
+		(at 374.65 43.18 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -21632,7 +21632,7 @@
 		(fields_autoplaced yes)
 		(uuid "48884a09-db35-47df-b17a-9d6b33a977e8")
 		(property "Reference" "#PWR023"
-			(at 386.08 43.18 0)
+			(at 378.46 43.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21641,7 +21641,7 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 378.46 43.1799 90)
+			(at 370.84 43.1799 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21650,7 +21650,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 382.27 43.18 0)
+			(at 374.65 43.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21659,7 +21659,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 382.27 43.18 0)
+			(at 374.65 43.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -21668,7 +21668,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 382.27 43.18 0)
+			(at 374.65 43.18 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24069,7 +24069,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 394.97 45.72 90)
+		(at 387.35 45.72 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -24078,7 +24078,7 @@
 		(fields_autoplaced yes)
 		(uuid "60548b29-31fc-4c45-b25a-fd50ea01444a")
 		(property "Reference" "#PWR029"
-			(at 401.32 45.72 0)
+			(at 393.7 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24087,7 +24087,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 398.78 45.7199 90)
+			(at 391.16 45.7199 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24096,7 +24096,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 394.97 45.72 0)
+			(at 387.35 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24105,7 +24105,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 394.97 45.72 0)
+			(at 387.35 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24114,7 +24114,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 394.97 45.72 0)
+			(at 387.35 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -31289,7 +31289,7 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_02x04_Odd_Even")
-		(at 387.35 45.72 0)
+		(at 379.73 45.72 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
@@ -31298,7 +31298,7 @@
 		(fields_autoplaced yes)
 		(uuid "bf381556-0f32-4516-8223-701e38c2d533")
 		(property "Reference" "J5"
-			(at 388.62 36.83 0)
+			(at 381 36.83 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -31306,7 +31306,7 @@
 			)
 		)
 		(property "Value" "Conn_02x04_Counter_Clockwise"
-			(at 388.62 39.37 0)
+			(at 381 39.37 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -31314,7 +31314,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x04_P2.54mm_Vertical"
-			(at 387.35 45.72 0)
+			(at 379.73 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -31323,7 +31323,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 387.35 45.72 0)
+			(at 379.73 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -31332,7 +31332,7 @@
 			)
 		)
 		(property "Description" "Generic connector, double row, 02x04, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 387.35 45.72 0)
+			(at 379.73 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -35040,7 +35040,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 382.27 45.72 270)
+		(at 374.65 45.72 270)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -35049,7 +35049,7 @@
 		(fields_autoplaced yes)
 		(uuid "fa465830-eddd-4e5d-8be3-04a966a917b1")
 		(property "Reference" "#PWR030"
-			(at 375.92 45.72 0)
+			(at 368.3 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -35058,7 +35058,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 378.46 45.7199 90)
+			(at 370.84 45.7199 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -35067,7 +35067,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 382.27 45.72 0)
+			(at 374.65 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -35076,7 +35076,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 382.27 45.72 0)
+			(at 374.65 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -35085,7 +35085,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 382.27 45.72 0)
+			(at 374.65 45.72 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -35843,6 +35843,350 @@
 			(project "esp32-canlincanlin"
 				(path "/83654c16-c4a9-4ecb-a820-5698f56bd80c"
 					(reference "R38")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 367.03 48.26) (xy 374.65 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb71f637-7525-4291-be80-496d13df5cbb")
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 364.49 48.26 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "fdc3b544-9c99-4689-8c59-e9aa257fdee5")
+		(property "Reference" "R66"
+			(at 358.89 46.06 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "330R"
+			(at 363.99 46.06 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 364.49 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 364.49 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 364.49 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C23138"
+			(at 364.49 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "9a3d7e56-8b78-413a-951d-56bdfc3befa2")
+		)
+		(pin "2"
+			(uuid "8d11d61f-923a-46f2-ae18-d872d7d82498")
+		)
+		(instances
+			(project "esp32-canlincanlin"
+				(path "/83654c16-c4a9-4ecb-a820-5698f56bd80c"
+					(reference "R66")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 367.03 50.8) (xy 374.65 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e664406c-2382-49e5-9a0d-6a7b81c36cba")
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 364.49 50.8 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "da3793ef-8994-4c8c-a4a7-c34689863df2")
+		(property "Reference" "R67"
+			(at 358.89 53 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "330R"
+			(at 363.99 53 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 364.49 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 364.49 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 364.49 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C23138"
+			(at 364.49 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "fba6a73c-1505-447c-99e2-309b7b82f0c5")
+		)
+		(pin "2"
+			(uuid "4661ad3f-cbab-4ce8-95f6-9954b1f4fd6f")
+		)
+		(instances
+			(project "esp32-canlincanlin"
+				(path "/83654c16-c4a9-4ecb-a820-5698f56bd80c"
+					(reference "R67")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 387.35 48.26) (xy 394.97 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e96c20bb-8294-411a-85e3-a3eb6746f51b")
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 397.51 48.26 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a6cc9a27-a56d-4c05-9fd4-7f2e03f368d2")
+		(property "Reference" "R68"
+			(at 398.11 46.06 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "330R"
+			(at 403.01 46.06 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 397.51 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 397.51 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 397.51 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C23138"
+			(at 397.51 48.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "74ed80e3-725a-4f1e-8976-39c9bd2a3ac6")
+		)
+		(pin "2"
+			(uuid "e32a7b61-b756-47a6-a981-d7094fbef22d")
+		)
+		(instances
+			(project "esp32-canlincanlin"
+				(path "/83654c16-c4a9-4ecb-a820-5698f56bd80c"
+					(reference "R68")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 387.35 50.8) (xy 394.97 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e17fdbd2-dcc5-45e4-b073-b4429bec5b3f")
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 397.51 50.8 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "42d66894-783e-4d37-8bf7-98e481612a29")
+		(property "Reference" "R69"
+			(at 398.11 53 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "330R"
+			(at 403.01 53 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 397.51 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 397.51 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 397.51 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C23138"
+			(at 397.51 50.8 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0dbf6489-1f0d-4728-a596-c8a65348d6af")
+		)
+		(pin "2"
+			(uuid "0b0aba0b-cb76-4768-a844-f0e32246e6ab")
+		)
+		(instances
+			(project "esp32-canlincanlin"
+				(path "/83654c16-c4a9-4ecb-a820-5698f56bd80c"
+					(reference "R69")
 					(unit 1)
 				)
 			)
