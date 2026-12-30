@@ -24,6 +24,7 @@ An ESP32-C6 board with two CAN and two LIN buses for 12 V automotive use. The bo
 | [docs/hardware.md](docs/hardware.md) | connectors, GPIOs, I/O expanders, power supply and sleep mode |
 | [docs/manufacturing.md](docs/manufacturing.md) | manufacturing, assembly and checks before ordering |
 | [docs/schematic.pdf](docs/schematic.pdf) | schematic |
+| [F.Cu](docs/layers/F.Cu.pdf), [In1.Cu](docs/layers/In1.Cu.pdf), [In2.Cu](docs/layers/In2.Cu.pdf), [B.Cu](docs/layers/B.Cu.pdf), [top silkscreen](docs/layers/F.Silkscreen.pdf), [bottom silkscreen](docs/layers/B.Silkscreen.pdf), [top mask](docs/layers/F.Mask.pdf), [bottom mask](docs/layers/B.Mask.pdf) | board layers as PDF, 1:1 on A4, seen from the top; the bottom silkscreen is mirrored so that it reads correctly |
 | [docs/bom.csv](docs/bom.csv) | bill of materials with LCSC part numbers |
 | [enclosure/](enclosure/) | 3D-printable enclosure |
 | [docs/board.step](docs/board.step) | 3D model of the board, for example for enclosure design |
